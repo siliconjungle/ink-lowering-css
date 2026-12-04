@@ -10,6 +10,7 @@ export function lower(unit) {
   if(unit.parser.context==='unicodeRange'&&unit.tree.type==='UnicodeRangeList')return unit.source;
   if(unit.parser.context==='componentValues'&&unit.tree.type==='ComponentValues')return unit.source;
   if(unit.parser.context==='valueDefinition'&&unit.tree.type==='ValueGrammar')return unit.source;
+  if(unit.parser.context==='math'&&unit.tree.type==='MathCalculation')return unit.source;
   return css.generate(css.fromPlainObject(structuredClone(unit.tree)));
 }
 

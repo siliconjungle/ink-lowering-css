@@ -1,5 +1,9 @@
 # Ink CSS source output
 
+Math captures produced by `raiseMath` return their exact original source,
+including comments and unterminated input accepted at EOF. Computed calculation-tree serialization,
+simplification and numeric evaluation remain open.
+
 `lower(unit)` emits a captured CSS syntax tree through the pinned css-tree
 generator. Component-value captures use a separate immutable lexical format;
 their output preserves the original source text exactly, including comments,
