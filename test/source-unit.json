@@ -1,0 +1,172 @@
+{
+  "format": "ink-web-source-v1",
+  "dialect": "css",
+  "filename": "public-example.css",
+  "source": "div{color:red}",
+  "source_sha256": "63dfb9cdf402a91fb8d97604299fb5a7d7a935c7b23268833fd9e7aebb907caf",
+  "parser": {
+    "name": "css-tree",
+    "version": "3.2.1",
+    "context": "stylesheet"
+  },
+  "tree": {
+    "type": "StyleSheet",
+    "loc": {
+      "source": "public-example.css",
+      "start": {
+        "offset": 0,
+        "line": 1,
+        "column": 1
+      },
+      "end": {
+        "offset": 14,
+        "line": 1,
+        "column": 15
+      }
+    },
+    "children": [
+      {
+        "type": "Rule",
+        "loc": {
+          "source": "public-example.css",
+          "start": {
+            "offset": 0,
+            "line": 1,
+            "column": 1
+          },
+          "end": {
+            "offset": 14,
+            "line": 1,
+            "column": 15
+          }
+        },
+        "prelude": {
+          "type": "SelectorList",
+          "loc": {
+            "source": "public-example.css",
+            "start": {
+              "offset": 0,
+              "line": 1,
+              "column": 1
+            },
+            "end": {
+              "offset": 3,
+              "line": 1,
+              "column": 4
+            }
+          },
+          "children": [
+            {
+              "type": "Selector",
+              "loc": {
+                "source": "public-example.css",
+                "start": {
+                  "offset": 0,
+                  "line": 1,
+                  "column": 1
+                },
+                "end": {
+                  "offset": 3,
+                  "line": 1,
+                  "column": 4
+                }
+              },
+              "children": [
+                {
+                  "type": "TypeSelector",
+                  "loc": {
+                    "source": "public-example.css",
+                    "start": {
+                      "offset": 0,
+                      "line": 1,
+                      "column": 1
+                    },
+                    "end": {
+                      "offset": 3,
+                      "line": 1,
+                      "column": 4
+                    }
+                  },
+                  "name": "div"
+                }
+              ]
+            }
+          ]
+        },
+        "block": {
+          "type": "Block",
+          "loc": {
+            "source": "public-example.css",
+            "start": {
+              "offset": 3,
+              "line": 1,
+              "column": 4
+            },
+            "end": {
+              "offset": 14,
+              "line": 1,
+              "column": 15
+            }
+          },
+          "children": [
+            {
+              "type": "Declaration",
+              "loc": {
+                "source": "public-example.css",
+                "start": {
+                  "offset": 4,
+                  "line": 1,
+                  "column": 5
+                },
+                "end": {
+                  "offset": 13,
+                  "line": 1,
+                  "column": 14
+                }
+              },
+              "important": false,
+              "property": "color",
+              "value": {
+                "type": "Value",
+                "loc": {
+                  "source": "public-example.css",
+                  "start": {
+                    "offset": 10,
+                    "line": 1,
+                    "column": 11
+                  },
+                  "end": {
+                    "offset": 13,
+                    "line": 1,
+                    "column": 14
+                  }
+                },
+                "children": [
+                  {
+                    "type": "Identifier",
+                    "loc": {
+                      "source": "public-example.css",
+                      "start": {
+                        "offset": 10,
+                        "line": 1,
+                        "column": 11
+                      },
+                      "end": {
+                        "offset": 13,
+                        "line": 1,
+                        "column": 14
+                      }
+                    },
+                    "name": "red"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "diagnostics": [],
+  "identity": "03539f8e4455f4f217c175093c8781d0c29d58675c6f7b2e01095e4d29fefcc1"
+}
