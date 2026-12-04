@@ -17,4 +17,9 @@ Complete runtime CSS grammar/recovery, canonical property-specific CSSOM
 formatting and preserved comment text, style resolution, layout and painting
 remain unfinished requirements.
 
+`lowerUnicodeRanges(ranges)` emits computed Unicode font descriptor intervals
+through the same ordinary Ink library used by CSS input. Immutable
+`unicodeRange` captures return their original source. Full font/CSSOM/host and
+source-equivalence acceptance remain separate.
+
 Install this development library from `git+https://github.com/siliconjungle/ink-lowering-css.git`. Internal dependencies use full Git commit pins. An npm registry release and complete web-platform support are not implied.
