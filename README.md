@@ -1,15 +1,12 @@
-# @ink/lowering-css
+# Ink CSS source output
 
-Source-format output from captured web-language representations.
+`lower(unit)` emits a captured CSS syntax tree through the pinned css-tree
+generator. Component-value captures use a separate immutable lexical format;
+their output preserves the original source text exactly, including comments,
+escapes and input characters normalized only for token capture.
 
-This is a development implementation. Full ECMAScript/TypeScript semantics, HTML/CSS browser execution, arbitrary React/Three.js projects, source correspondence, complete target/standards conformance and performance remain unfinished. Publication is not a completion claim.
+This package supplies CSS source output. Runtime CSS parsing, serialization of
+newly computed token streams, style resolution, layout and painting remain
+separate unfinished requirements.
 
-Install from this public Git repository:
-
-```sh
-npm install git+https://github.com/siliconjungle/ink-lowering-css.git
-```
-
-Internal Ink dependencies use exact 40-character public Git commit pins. An npm registry release is not implied. The package includes its own source and license; no private workspace runtime directory is required.
-
-Run the package boundary check with `npm test`. Use an independently installed Ink compiler executable when calling admission/lowering APIs.
+Install this development library from `git+https://github.com/siliconjungle/ink-lowering-css.git`. Internal dependencies use full Git commit pins. An npm registry release and complete web-platform support are not implied.

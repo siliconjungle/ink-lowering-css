@@ -1,13 +1,13 @@
 {
-  "format": "ink-web-public-source-export-v1",
-  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "format": "ink-web-public-source-export-v2",
+  "source_revision": "50f20800e03d021c890218b0f3ca2a5bf21206bd",
   "source_package": "@ink/lowering-css",
   "source_files": {
-    "packages/lowering-css/index.mjs": "d3b717802b2c73aebbde470f02daaf49895b69bef69127dd5a1de87d522cee45",
-    "packages/lowering-css/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+    "packages/lowering-css/index.mjs": "bb252fc9846bbf20de26767f7632b27dc67b0e320e9413e03980840c95715fd7"
   },
   "internal_dependencies": {
     "@ink/web-ir": "2e58c36d0a9b7577856936a314f567d83c502b8d"
   },
-  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+  "previous_public_commit": "4a33b7e98c912ae44925c0dd32678db0e59d258b",
+  "scope": "Exact authored implementation/runtime source with derived repository/dependency/documentation metadata. Preserves public Git ancestry. Publication is not a source-equivalence or full language/browser/target/performance claim."
 }
