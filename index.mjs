@@ -9,6 +9,7 @@ export function lower(unit) {
   // serializing newly computed token streams is a separate unfinished stage.
   if(unit.parser.context==='unicodeRange'&&unit.tree.type==='UnicodeRangeList')return unit.source;
   if(unit.parser.context==='componentValues'&&unit.tree.type==='ComponentValues')return unit.source;
+  if(unit.parser.context==='valueDefinition'&&unit.tree.type==='ValueGrammar')return unit.source;
   return css.generate(css.fromPlainObject(structuredClone(unit.tree)));
 }
 
